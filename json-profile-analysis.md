@@ -1,3 +1,8 @@
+---
+name: json-profile-analysis
+description: Analyse structurelle d'un profil JSON L-Connect. Identifie les champs pertinents, distingue faits et inférences, et prépare la base pour un mapping fiable.
+---
+
 # Skill: json-profile-analysis
 
 ## Quand l'utiliser

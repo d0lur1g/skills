@@ -1,3 +1,8 @@
+---
+name: bug-diagnosis
+description: Diagnostic d'un bug reproductible dans lconnect-auto-profiler. Identifie la cause probable à partir des logs, stack traces ou comportements observés, et propose le correctif minimal vérifiable.
+---
+
 # Skill: bug-diagnosis
 
 ## Quand l'utiliser

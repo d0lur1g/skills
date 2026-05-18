@@ -1,3 +1,8 @@
+---
+name: architecture-decision-record
+description: Arbitre entre 2 ou 3 options d'architecture (parser, mapper, DTO, services) pour lconnect-auto-profiler. Évalue chaque option et donne une recommandation nette avec critères de validation.
+---
+
 # Skill: architecture-decision-record
 
 ## Quand l'utiliser

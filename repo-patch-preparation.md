@@ -1,3 +1,8 @@
+---
+name: repo-patch-preparation
+description: Prépare ou applique un patch minimal et traçable dans le repo GitHub de lconnect-auto-profiler via MCP. Annonce le plan, liste les fichiers impactés et propose un message de commit normalisé.
+---
+
 # Skill: repo-patch-preparation
 
 ## Quand l'utiliser

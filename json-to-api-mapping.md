@@ -1,3 +1,8 @@
+---
+name: json-to-api-mapping
+description: Déduit et formalise les règles de conversion entre un profil JSON L-Connect, le modèle C# intermédiaire et le payload de l'API locale. Indique le niveau de confiance et les cas non couverts.
+---
+
 # Skill: json-to-api-mapping
 
 ## Quand l'utiliser

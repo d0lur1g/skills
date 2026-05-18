@@ -1,3 +1,8 @@
+---
+name: profile-diff-analysis
+description: Compare deux profils L-Connect ou plus pour isoler les champs réellement responsables d'un changement de comportement observable (vitesse, mode, couleurs, segments).
+---
+
 # Skill: profile-diff-analysis
 
 ## Quand l'utiliser

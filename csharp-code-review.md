@@ -1,3 +1,8 @@
+---
+name: csharp-code-review
+description: Revue ciblée du code C# du projet lconnect-auto-profiler. Priorise les défauts qui cassent le mapping, la sérialisation, la nullabilité ou l'appel API. Propose un correctif localisé.
+---
+
 # Skill: csharp-code-review
 
 ## Quand l'utiliser

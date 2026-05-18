@@ -1,3 +1,8 @@
+---
+name: step-by-step-guidance
+description: Produit un guide pas à pas directement applicable pour toute tâche dans lconnect-auto-profiler. Une étape = une action. Inclut fichier, zone, changement, vérification et résultat attendu.
+---
+
 # Skill: step-by-step-guidance
 
 ## Quand l'utiliser

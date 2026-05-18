@@ -1,3 +1,8 @@
+---
+name: validation-test-design
+description: Conçoit la méthode de validation la plus courte et fiable avant d'intégrer un mapping, un correctif ou une évolution du parser dans lconnect-auto-profiler.
+---
+
 # Skill: validation-test-design
 
 ## Quand l'utiliser
